@@ -2,6 +2,8 @@
 
 This repository contains the full stack Water Droplet project. It includes a Python backend (a Flask server, the `droplet_backend` package) in `backend/` and a React frontend in `frontend/`.
 
+A new lab member should start with [DEVELOPER_GUIDE.md](DEVELOPER_GUIDE.md): what each source file does, the full requirements, and how to run and use the app.
+
 There are two ways to run it: **Docker** (recommended — one container serving both the UI and the API, no Python or npm setup on the host) or the **manual development setup** (backend from source, frontend built or on its own dev server).
 
 ## Running with Docker (recommended)
